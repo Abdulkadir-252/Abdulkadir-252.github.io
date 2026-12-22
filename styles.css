@@ -118,6 +118,7 @@ dl { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.35rem 1rem; margin
 dt { color: var(--slate); }
 dd { margin: 0; }
 .links { display: flex; gap: 1.2rem; margin: 0; font-weight: 600; }
+.note { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--slate); }
 
 /* Experience is a real chronology, so it gets a timeline. */
 .timeline { list-style: none; margin: 1.5rem 0 0; padding: 0; }
