@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdulkadir Mohamed Abdi | Software Engineer</title>
+  <meta name="description" content="Software engineer in Ankara building AI agents, full-stack web apps and the CI/CD pipelines that test and ship them. Projects, experience and skills.">
+  <meta property="og:title" content="Abdulkadir Mohamed Abdi, Software Engineer">
+  <meta property="og:description" content="AI agents, full-stack web apps and DevOps. Six projects with code, tests and CI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abdulkadir-252.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="site-head">
+    <a class="name" href="#top">Abdulkadir Mohamed Abdi</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="https://github.com/Abdulkadir-252">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="intro">
+      <p class="welcome" aria-hidden="true">
+        <span lang="so">Soo dhawoow.</span>
+        <span lang="en">Welcome.</span>
+        <span lang="tr">Hoş geldiniz.</span>
+        <span lang="ar" dir="rtl">أهلاً وسهلاً.</span>
+      </p>
+      <h1 id="intro">I’m Abdulkadir, a software engineer in Ankara. I build AI agents, full-stack web apps, and the pipelines that test and ship them.</h1>
+      <p class="lede">Software Engineering graduate of Ostim Technical University (2026). I led a five-person team to deliver a mental-health consultation platform, and every project below has public code, automated tests and continuous integration.</p>
+      <p class="actions">
+        <a class="button primary" href="#projects">See my projects</a>
+        <a class="button" href="https://github.com/Abdulkadir-252">Open my GitHub</a>
+      </p>
+      <p class="facts">Open to junior software engineer roles in Turkey and remote. I speak Somali, English (C1), Turkish (C1) and Arabic (B1).</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-intro">Each one solves a concrete problem and runs its tests on every change.</p>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Fintech AI Support Agent</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/fintech-support-agent/actions/workflows/ci.yml/badge.svg" alt="CI status for Fintech AI Support Agent" height="20">
+        </div>
+        <p>A customer-support agent for a digital bank. It answers from help-center articles and uses Claude tool calling to look up the signed-in customer’s balances, transactions and cards. Risky actions, like freezing a card, wait for the customer to confirm.</p>
+        <dl>
+          <dt>Built with</dt><dd>Python, FastAPI, Claude API, SQLAlchemy, PostgreSQL, Docker</dd>
+          <dt>Proof</dt><dd>32 tests with a fake model client, Docker health check in CI</dd>
+        </dl>
+        <p class="links"><a href="https://github.com/Abdulkadir-252/fintech-support-agent">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Knowledge MCP Server</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/knowledge-mcp-server/actions/workflows/ci.yml/badge.svg" alt="CI status for Knowledge MCP Server" height="20">
+        </div>
+        <p>A Model Context Protocol server that gives Claude Desktop and Claude Code a personal knowledge base. The assistant can save notes, search them with ranked full-text search and write summaries that cite each note.</p>
+        <dl>
+          <dt>Built with</dt><dd>TypeScript, MCP SDK, Zod, SQLite FTS5 with BM25 ranking</dd>
+          <dt>Proof</dt><dd>24 tests, including a real MCP client talking to the server, plus a smoke test over stdio on Node 22 and 24</dd>
+        </dl>
+        <p class="links"><a href="https://github.com/Abdulkadir-252/knowledge-mcp-server">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Pulse uptime monitor</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/pulse/actions/workflows/ci.yml/badge.svg" alt="CI/CD status for Pulse" height="20">
+        </div>
+        <p>A Go service that checks websites on a schedule and reports uptime, response times and Prometheus metrics. Every push deploys it to a real Kubernetes cluster in CI, tests it there and performs a zero-downtime restart.</p>
+        <dl>
+          <dt>Built with</dt><dd>Go, Docker (distroless, non-root), Kubernetes, Kustomize, Prometheus, GitHub Actions</dd>
+          <dt>Proof</dt><dd>Race-detector tests with 88–97% coverage, Trivy image scan, govulncheck, graceful-shutdown test</dd>
+        </dl>
+        <p class="links"><a href="https://github.com/Abdulkadir-252/pulse">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>DevKit</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/devkit/actions/workflows/deploy.yml/badge.svg" alt="Deploy status for DevKit" height="20">
+        </div>
+        <p>Seven tools developers reach for every day: a JWT decoder, cron explainer, Dockerfile linter, subnet calculator, JSON formatter, Base64 and timestamps. They run entirely in the browser, and the page’s security policy blocks every network request, so pasted secrets cannot leave it.</p>
+        <dl>
+          <dt>Built with</dt><dd>TypeScript, Vite, Content Security Policy, GitHub Pages</dd>
+          <dt>Proof</dt><dd>32 unit tests, deployed automatically after every passing build</dd>
+        </dl>
+        <p class="links"><a href="https://abdulkadir-252.github.io/devkit/">Try it live</a> <a href="https://github.com/Abdulkadir-252/devkit">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Investment Portfolio Tracker</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/portfolio-tracker/actions/workflows/ci.yml/badge.svg" alt="CI status for Investment Portfolio Tracker" height="20">
+        </div>
+        <p>Record stock and crypto trades and watch your portfolio’s value, profit and loss update live as prices stream in. It refuses impossible history, such as selling shares you do not own.</p>
+        <dl>
+          <dt>Built with</dt><dd>Next.js 15, TypeScript, Prisma, PostgreSQL, Server-Sent Events, Tailwind CSS</dd>
+          <dt>Proof</dt><dd>20 unit tests and 15 end-to-end API tests against PostgreSQL in CI</dd>
+        </dl>
+        <p class="links"><a href="https://github.com/Abdulkadir-252/portfolio-tracker">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Heal Talk</h3>
+          <span class="tag">Graduation project, team lead</span>
+        </div>
+        <p>A mental-health platform connecting patients with psychologists: search, appointment booking, real-time messaging, video consultations and an admin panel. I led the five-person Scrum team, built the AI assistant in the patient dashboard and worked on the frontend and backend.</p>
+        <dl>
+          <dt>Built with</dt><dd>Next.js, React, TypeScript, Prisma, PostgreSQL, Socket.io, Agora</dd>
+          <dt>Role</dt><dd>Lead Developer and Project Manager, supervised by Assist. Prof. Maksat Atagoziev</dd>
+        </dl>
+      </article>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2025–2026</p>
+          <div>
+            <h3>Lead Developer and Project Manager, Heal Talk</h3>
+            <p>Ran the project with Scrum on Jira, modelled the system in UML and delivered a working MVP covering patient, psychologist and admin journeys.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2026</p>
+          <div>
+            <h3>Freelance Full-Stack Web Developer</h3>
+            <p>Gathered requirements from a language instructor, then designed, built and deployed an online learning platform for their courses.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Nov 2025 to now</p>
+          <div>
+            <h3>English Language Instructor, Saradil Institute</h3>
+            <p>Teach A1–B2 courses. Named Teacher of the Month in February 2026.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Ongoing</p>
+          <div>
+            <h3>Student Representative, Ostim Technical University</h3>
+            <p>Represent Somali students to university leadership and organise community events in Ankara.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>AI agents</h3>
+          <p>Claude API tool calling, Model Context Protocol servers, retrieval with BM25, prompt engineering, safe human-in-the-loop actions</p>
+        </div>
+        <div>
+          <h3>Full-stack</h3>
+          <p>TypeScript, React, Next.js, Python, FastAPI, PostgreSQL, Prisma, SQLAlchemy, JWT authentication, Server-Sent Events, Socket.io</p>
+        </div>
+        <div>
+          <h3>DevOps</h3>
+          <p>Docker, Kubernetes, Kustomize, GitHub Actions CI/CD, Prometheus metrics, Trivy, Go, Git</p>
+        </div>
+        <div>
+          <h3>Ways of working</h3>
+          <p>Agile Scrum, Jira, UML modelling, automated testing, accessible and responsive UI</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education and certificates</h2>
+      <p><strong>B.Sc. Software Engineering</strong>, Ostim Technical University, Ankara, 2022–2026. Taught in English.</p>
+      <ul class="certs">
+        <li>Ethical Hacker, Cisco Networking Academy (2025)</li>
+        <li>Python Essentials, Cisco Networking Academy (2025)</li>
+        <li>ChatGPT Prompt Engineering for Developers, DataCamp (2025)</li>
+        <li>AI Fundamentals track, DataCamp (2025)</li>
+        <li>Intermediate Object-Oriented Programming in Python, DataCamp (2025)</li>
+        <li>Introduction to Git and Intermediate Git, DataCamp (2025)</li>
+        <li>Data Manipulation with Pandas and Data Visualization with Seaborn, DataCamp (2025)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p>Want to talk about a role? <a href="https://github.com/Abdulkadir-252">Find me on GitHub</a>.</p>
+    <p class="small">This site is plain HTML and CSS, checked and deployed by GitHub Actions. Built with AI-assisted development. Font: Bricolage Grotesque (SIL Open Font License).</p>
+  </footer>
+</body>
+</html>
