@@ -6,12 +6,13 @@
   <title>Abdulkadir Mohamed Abdi | Software Engineer</title>
   <meta name="description" content="Software engineer in Ankara building AI agents, full-stack web apps and the CI/CD pipelines that test and ship them. Projects, experience and skills.">
   <meta property="og:title" content="Abdulkadir Mohamed Abdi, Software Engineer">
-  <meta property="og:description" content="AI agents, full-stack web apps and DevOps. Eight projects with code, tests and CI, seven of them live.">
+  <meta property="og:description" content="AI agents, full-stack web apps and DevOps. Ten projects with code, tests and CI, nine of them live.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://abdulkadir-252.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="wake.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#projects">Skip to projects</a>
@@ -45,9 +46,9 @@
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
-      <p class="section-intro">Each one solves a concrete problem and runs its tests on every change. Seven are live, so you can try them.</p>
+      <p class="section-intro">Each one solves a concrete problem and runs its tests on every change. Nine are live, so you can try them.</p>
 
-      <p class="note">These run on free hosting, so the first visit to a live demo can take up to a minute while the server wakes.</p>
+      <p class="note">Some live demos sleep when nobody is using them. Opening this page wakes them, so after about a minute they open right away.</p>
 
       <article class="project">
         <div class="project-head">
@@ -155,6 +156,32 @@
 
       <article class="project">
         <div class="project-head">
+          <h3>Tarak Berber</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/tarak-berber/actions/workflows/deploy.yml/badge.svg" alt="CI status for Tarak Berber" height="20">
+        </div>
+        <p>Appointment booking for a fictional barbershop in Ankara, in Turkish and English. Customers book, move or cancel a visit and add it to their calendar; the owner sees each day by chair and can export it. Bookings are saved in the visitor’s own browser.</p>
+        <dl>
+          <dt>Built with</dt><dd>React, JavaScript, CSS, Vite, GitHub Pages</dd>
+          <dt>Proof</dt><dd>29 unit tests for the booking rules, so two appointments with one barber never overlap, run before every deploy</dd>
+        </dl>
+        <p class="links"><a href="https://abdulkadir-252.github.io/tarak-berber/">Try it live</a> <a href="https://github.com/Abdulkadir-252/tarak-berber">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Sky and Lira</h3>
+          <img class="ci" src="https://github.com/Abdulkadir-252/sky-and-lira/actions/workflows/deploy.yml/badge.svg" alt="CI status for Sky and Lira" height="20">
+        </div>
+        <p>Live weather for any city, and what the lira is worth against 13 currencies. The charts are hand-built and work with a mouse, touch or the keyboard, and each one can be read as a table.</p>
+        <dl>
+          <dt>Built with</dt><dd>React, JavaScript, SVG, Open-Meteo and Frankfurter APIs, GitHub Pages</dd>
+          <dt>Proof</dt><dd>34 unit tests for the data logic, run before every deploy</dd>
+        </dl>
+        <p class="links"><a href="https://abdulkadir-252.github.io/sky-and-lira/">Try it live</a> <a href="https://github.com/Abdulkadir-252/sky-and-lira">Read the code</a></p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
           <h3>Heal Talk</h3>
           <span class="tag">Graduation project, team lead</span>
         </div>
@@ -232,7 +259,7 @@
 
   <footer class="site-foot">
     <p>Want to talk about a role or a project? <a href="https://www.linkedin.com/in/abdulkadir-mohamed-abdi-297095387">Message me on LinkedIn</a> or <a href="https://github.com/Abdulkadir-252">find me on GitHub</a>.</p>
-    <p class="small">This site is plain HTML and CSS, checked and deployed by GitHub Actions. Built with AI-assisted development. Font: Bricolage Grotesque (SIL Open Font License).</p>
+    <p class="small">This site is plain HTML and CSS with one small script that wakes the demos, checked and deployed by GitHub Actions. Built with AI-assisted development. Font: Bricolage Grotesque (SIL Open Font License).</p>
   </footer>
 </body>
 </html>
