@@ -6,8 +6,10 @@
   const wake = () => {
     if (document.visibilityState !== "visible" || Date.now() - last < asleepAfter) return;
     last = Date.now();
-    const demos = new Set([...document.querySelectorAll('a[href*=".onrender.com"]')].map((a) => new URL(a.href).origin));
-    for (const origin of demos) fetch(origin, { mode: "no-cors", credentials: "omit", cache: "no-store" }).catch(() => {});
+    // A link can name a lighter path to ping with data-wake (an app's /health endpoint,
+    // which those apps allow to be fetched from another site).
+    const demos = new Set([...document.querySelectorAll('a[href*=".onrender.com"]')].map((a) => new URL(a.dataset.wake || "/", a.href).href));
+    for (const url of demos) fetch(url, { mode: "no-cors", credentials: "omit", cache: "no-store" }).catch(() => {});
   };
   document.addEventListener("visibilitychange", wake); // also when someone comes back to this tab later
   wake();
